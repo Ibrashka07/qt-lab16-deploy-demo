@@ -1,0 +1,11 @@
+build/
+dist/
+AppDir/
+*.AppImage
+*.exe
+*.dll
+*.so*
+CMakeLists.txt.user*
+env.bat
+.DS_Store
+.qtcreator/
